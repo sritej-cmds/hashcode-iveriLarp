@@ -1,0 +1,10 @@
+RESTler:
+https://github.com/microsoft/restler-fuzzer
+6d984deedbc54aad957fa3da0c7e9e5df23a2aee
+
+RESTLess:
+https://github.com/sunsunk/RESTLess
+071d968b415172cf7dad5e81f00501a624cf3c38
+
+Original iveriLarp experiment:
+49d88c3

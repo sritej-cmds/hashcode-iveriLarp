@@ -1,0 +1,1 @@
+method,trial,budget_seconds,elapsed_seconds,requests,2xx,4xx,5xx,network_errors,coverage_pct,confirmed_bugs

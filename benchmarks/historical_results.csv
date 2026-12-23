@@ -1,0 +1,13 @@
+method,run,budget_seconds,elapsed_seconds,requests,2xx,4xx,5xx,network_errors,success_pct,coverage,rendered,endpoint_labels,restler_bug_buckets,restler_reproduced_buckets,iverilarp_reproduced_5xx,count_source,source
+standard,run1,,,2219,,,,,,2 / 43,36 / 43,,8,8,,RESTler engine summary,standard/run1/Fuzz/RestlerResults/experiment25/logs/testing_summary.json
+standard,run2,,,2199,,,,,,2 / 43,36 / 43,,8,8,,RESTler engine summary,standard/run2/Fuzz/RestlerResults/experiment24/logs/testing_summary.json
+enriched,run1,,,2568,,,,,,2 / 43,36 / 43,,8,8,,RESTler engine summary,enriched/run1/Fuzz/RestlerResults/experiment24/logs/testing_summary.json
+enriched,run2,,,2625,,,,,,2 / 43,36 / 43,,8,8,,RESTler engine summary,enriched/run2/Fuzz/RestlerResults/experiment23/logs/testing_summary.json
+iveriLarp,loop-20261025T055555Z,300,135.3,297,9,288,0,,3.03,,,2,,,0,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T055555Z/loop_report.json
+iveriLarp,loop-20261025T060321Z,300,116.8,173,5,120,48,,2.89,,,4,,,1,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T060321Z/loop_report.json
+iveriLarp,loop-20261025T061140Z,480,217.2,264,5,163,96,,1.89,,,6,,,2,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T061140Z/loop_report.json
+iveriLarp,loop-20261025T062121Z,300,117.4,100,5,71,24,,5.0,,,4,,,1,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T062121Z/loop_report.json
+iveriLarp,loop-20261025T070059Z,300,119.4,173,5,120,48,,2.89,,,4,,,1,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T070059Z/loop_report.json
+iveriLarp,loop-20261025T072919,300,294.3,2194,278,1632,284,0,12.67,,,6,,,2,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T072919/loop_report.json
+iveriLarp,loop-20261025T111401,300,294.1,2424,308,1802,314,0,12.71,,,6,,,2,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T111401/loop_report.json
+iveriLarp,loop-20261025T125249,300,294.1,2378,302,1768,308,0,12.7,,,6,,,2,iveriLarp loop report,artifacts/llm_budget_loop/loop-20261025T125249/loop_report.json

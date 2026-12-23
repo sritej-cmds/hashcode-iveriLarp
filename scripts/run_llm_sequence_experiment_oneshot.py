@@ -382,10 +382,10 @@ def scrub_token(directory: Path, token: str | None) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--spec", default="crapi-openapi.json")
-    ap.add_argument("--restler-dll", default="~/Documents/restler_bin/restler/Restler.dll")
-    ap.add_argument("--dictionary", default="/tmp/llm-restler-bench/Compile/dict.json")
-    ap.add_argument("--settings", default="/tmp/llm-restler-bench/Compile/engine_settings.json")
+    ap.add_argument("--spec", default=os.environ.get("IVERILARP_SPEC", "crapi-openapi.json"))
+    ap.add_argument("--restler-dll", default=os.environ.get("IVERILARP_RESTLER_DLL", str(ROOT.parent / "restler_bin/restler/Restler.dll")))
+    ap.add_argument("--dictionary", default=os.environ.get("IVERILARP_DICTIONARY", str(ROOT / "artifacts/compile/Compile/dict.json")))
+    ap.add_argument("--settings", default=os.environ.get("IVERILARP_SETTINGS", str(ROOT / "artifacts/compile/Compile/engine_settings.json")))
     ap.add_argument("--output-root", default="artifacts/llm_sequence_experiment")
     ap.add_argument("--target-ip", default="127.0.0.1")
     ap.add_argument("--target-port", type=int, default=8888)
