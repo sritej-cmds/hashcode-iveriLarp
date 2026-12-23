@@ -3,7 +3,7 @@
 set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$ROOT" || exit 2
 RESTLER_BIN="${RESTLER_BIN:-$ROOT/../restler_bin}"
-RESTLER_PY="${RESTLER_PY:-$HOME/Documents/restler_venv/bin/python}"
+RESTLER_PY="${RESTLER_PY:-python3}"
 SPEC="${SPEC:-$ROOT/../restler-fuzzer/demo_server/swagger.json}"
 TARGET_HOST="${TARGET_HOST:-127.0.0.1}"; TARGET_PORT="${TARGET_PORT:-8899}"
 HEALTH_PATH="${HEALTH_PATH:-/api/blog/posts}"

@@ -94,8 +94,8 @@ def parse_oneshot(root):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--baseline", default="~/Documents/crapi-restless-baseline/results/benchmark/standard/run1")
-    ap.add_argument("--oneshot", default="artifacts/llm_sequence_experiment/run-20261025T014831Z")
+    ap.add_argument("--baseline", required=True)
+    ap.add_argument("--oneshot", required=True)
     args = ap.parse_args()
 
     baseline_path = Path(args.baseline).expanduser().resolve()

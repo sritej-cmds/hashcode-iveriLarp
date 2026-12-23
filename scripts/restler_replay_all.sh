@@ -4,7 +4,7 @@
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$ROOT" || exit 9
 PORT="${TARGET_PORT:-8899}"
 DLL="${RESTLER_BIN:-$ROOT/../restler_bin}/restler/Restler.dll"
-PY="${RESTLER_PY:-$HOME/Documents/restler_venv/bin/python}"
+PY="${RESTLER_PY:-python3}"
 D=$(ls -d "$ROOT"/artifacts/restler_demo/baseline_fuzz-lean_*/rep1/FuzzLean/RestlerResults/experiment*/bug_buckets | tail -1)
 [ -d "$D" ] || { echo "no bug_buckets dir; run scripts/run_restler_baseline.sh first"; exit 2; }
 OUT="$ROOT/artifacts/restler_demo/replay_all"; rm -rf "$OUT"; mkdir -p "$OUT"
