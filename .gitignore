@@ -36,3 +36,7 @@ artifacts/*
 .cache/
 models/
 checkpoints/
+# Temporary development files
+*.bak*
+*.failed*
+__MACOSX/
